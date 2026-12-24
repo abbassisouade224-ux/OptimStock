@@ -1,0 +1,151 @@
+.credit-page {
+  width: 100%;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding-bottom: 12px;
+  min-height: 0;
+}
+
+.credit-header {
+  background-color: var(--primary-green);
+  color: var(--white);
+  padding: 16px 14px;
+  border-radius: 20px;
+  text-align: center;
+  margin-bottom: 12px;
+}
+
+.credit-header h2 {
+  font-size: 19px;
+  font-weight: 800;
+}
+
+.credit-tabs {
+  display: flex;
+  background-color: #e5e7eb;
+  border-radius: 20px;
+  padding: 4px;
+  margin-bottom: 12px;
+}
+
+.credit-tab {
+  flex: 1;
+  border: none;
+  background: transparent;
+  padding: 9px 8px;
+  border-radius: 16px;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--text-muted);
+  cursor: pointer;
+}
+
+.credit-tab.active {
+  background-color: var(--primary-green);
+  color: var(--white);
+}
+
+.credit-list {
+  flex: 1;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.credit-card {
+  background: var(--white);
+  border-radius: 16px;
+  padding: 12px;
+  box-shadow: var(--shadow);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.credit-card-top {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.credit-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--primary-green);
+  color: var(--white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 13px;
+  flex-shrink: 0;
+}
+
+.credit-card-top strong {
+  display: block;
+  font-size: 14px;
+  color: var(--text-dark);
+}
+
+.credit-card-top p {
+  font-size: 11.5px;
+  color: var(--text-muted);
+}
+
+.credit-card-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.btn-whatsapp {
+  flex: 1;
+  background: #25d366;
+  color: var(--white);
+  border: none;
+  border-radius: 10px;
+  padding: 9px 8px;
+  font-size: 11.5px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.btn-history {
+  flex: 1;
+  background: #f1f5f9;
+  color: var(--text-dark);
+  border: none;
+  border-radius: 10px;
+  padding: 9px 8px;
+  font-size: 11.5px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.btn-generate-qr {
+  width: 100%;
+  background: var(--primary-green-light);
+  color: var(--primary-green);
+  border: 1px solid #a7f3d0;
+  border-radius: 10px;
+  padding: 9px;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.btn-add-credit {
+  width: 100%;
+  background-color: var(--primary-green);
+  color: var(--white);
+  border: none;
+  border-radius: 12px;
+  padding: 12px;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  margin-top: auto;
+}

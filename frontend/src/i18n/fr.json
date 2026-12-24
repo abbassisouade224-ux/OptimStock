@@ -1,0 +1,101 @@
+{
+  "nav": {
+    "accueil": "Accueil",
+    "stock": "Stock",
+    "caisse": "Caisse",
+    "credit": "Crédit",
+    "plus": "Plus"
+  },
+  "login": {
+    "subtitle": "Gestion commerciale intelligente",
+    "title": "Connexion",
+    "phone": "Numéro de téléphone",
+    "password": "Mot de passe",
+    "submit": "Se connecter",
+    "noAccount": "Pas encore de compte ?",
+    "register": "Créer un magasin (Essai 2 mois)"
+  },
+  "dashboard": {
+    "hello": "Bonjour, Hassan -",
+    "store": "Magasin Derb Omar",
+    "todayProfit": "Aujourd'hui tu as gagné",
+    "vsYesterday": "+12% par rapport à hier",
+    "ventes": "Ventes",
+    "depenses": "Dépenses",
+    "credit": "Crédit",
+    "alertes": "Alertes",
+    "rupture": "3 produits en rupture",
+    "ruptureSub": "Stock critique - à réapprovisionner",
+    "expire": "2 produits expirent bientôt",
+    "expireSub": "DLC dans moins de 5 jours",
+    "pendingCredits": "Crédits en attente",
+    "seeAll": "Voir tout >",
+    "remindWhatsapp": "Rappeler WhatsApp"
+  },
+  "caisse": {
+    "offline": "Hors-ligne • Sync auto",
+    "subtitle": "Caisse • POS • Vente Rapide",
+    "scan": "Scanner Code-barres",
+    "products": "Produits",
+    "seeAll": "Voir tout >",
+    "cart": "Panier :",
+    "total": "Total",
+    "payment": "Paiement",
+    "cash": "Espèces",
+    "credit": "Crédit / Salaf",
+    "family": "Remise Famille / Amis -10%",
+    "validate": "Valider la vente • Facture PDF",
+    "empty": "Cliquez sur un produit pour l'ajouter"
+  },
+  "daman": {
+    "title": "Daman & Caisse",
+    "given": "Daman Donné",
+    "received": "Daman Reçu",
+    "returnBefore": "Retour avant 20 Déc",
+    "daysLeft": "5 jours restants",
+    "generateQr": "Générer Reçu QR / PDF",
+    "history": "Historique Daman"
+  },
+  "omar": {
+    "title": "Assistant Omar",
+    "subtitle": "En ligne • Répond en Darija & FR",
+    "placeholder": "Écris ta question à Omar...",
+    "send": "Envoyer",
+    "welcome": "Salam Hassan ! Je suis Omar. Pose-moi une question sur ton stock, tes ventes ou tes crédits."
+  },
+  "stock": {
+    "title": "Gestion du Stock",
+    "subtitle": "Suivi en temps réel",
+    "search": "Rechercher un produit...",
+    "all": "Tous",
+    "low": "Rupture",
+    "expiring": "Expire bientôt",
+    "addBtn": "+ Ajouter un produit",
+    "inStock": "En stock",
+    "outOfStock": "Rupture",
+    "expiringBadge": "Expire < 5j",
+    "save": "Enregistrer",
+    "cancel": "Annuler",
+    "namePlaceholder": "Nom du produit (ex: Sucre)",
+    "qtyPlaceholder": "Quantité",
+    "pricePlaceholder": "Prix (DH)"
+  },
+  "register": {
+    "headerTitle": "OptimStock • Inscription",
+    "title": "Crée ton magasin en 2 min",
+    "subtitle": "Renseigne les informations ci-dessous pour démarrer",
+    "storeName": "Nom du magasin",
+    "storePlaceholder": "Ex : Boutique El Amine",
+    "fullName": "Nom complet",
+    "namePlaceholder": "Ex : Fatima El Idrissi",
+    "phone": "Téléphone",
+    "phonePlaceholder": "+212 6 00 00 00 00",
+    "city": "Ville",
+    "cityPlaceholder": "Derb-Omar, Casablanca",
+    "submit": "Commencer l'essai gratuit 2 mois",
+    "alreadyAccount": "Déjà un compte ?",
+    "loginLink": "Se connecter",
+    "terms": "En continuant, vous acceptez nos Conditions et Politique de confidentialité.",
+    "error": "Veuillez remplir tous les champs obligatoires."
+  }
+}
