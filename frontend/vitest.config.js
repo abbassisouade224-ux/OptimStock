@@ -6,7 +6,10 @@ export default defineConfig({
     include: /\.(js|jsx)$/
   })],
   test: {
-    environment: 'jsdom'
+    environment: 'jsdom',
+    pool: 'threads',
+    maxWorkers: 1,
+    fileParallelism: false
   },
   esbuild: {
     loader: 'jsx',
